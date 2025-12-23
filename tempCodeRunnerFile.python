@@ -1,0 +1,7 @@
+x=int(input("donner le nb des eleves"))
+s=0
+for i in range (x,x+1):
+    note=int(input("donner le note de l'eleve",i))
+    s=s+note
+    moy=s/x
+print("la moyenne de classe est",moy )
